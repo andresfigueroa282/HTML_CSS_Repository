@@ -4,10 +4,7 @@ body {
     background-color: #EBF4DD;
 }
 
-#header {
-    border: 1px solid black;
-    border-radius: 25px;
-}
+
 
 h3 {
     border: 1px solid black;
@@ -19,10 +16,11 @@ h3 {
     box-shadow: 5px 5px black;
     flex-wrap: wrap;
     justify-content:center;
+    
 }
 
-#objective {
-    margin-top: 5%;
+#section1-box3 {
+    margin-top: 6%;
     text-align: center;
 }
 
@@ -81,56 +79,89 @@ hr {
     margin-top: -10px;
 }
 
-img {
-    margin-left: 2.5%;
-    max-width: 40%;
-    height: auto; 
-    float: left;
+/* Section 1 */
+
+#section1-container {
+    border: 1px solid blue;
     border-radius: 25px;
 }
 
-#pfp {
+#section1-inner-container {
     margin-top: 2.5%;
     margin-bottom: 2.5%;
-    padding-top: 10px;
-    padding-right: 10px;
-    border: 1px solid black;
-    display: flex;
+    /* padding-top: 10px;
+    padding-right: 10px; */
+    border: 1px solid red;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     flex-wrap: wrap;
     width: 100%;
     background-color: #5A7863;
     border-radius: 20px;
 }
 
-h1 {
-    float: left;
+#section1-box1 {
+    margin-top: 3%;
     margin-left: 2.5%;
-    /* border: 1px solid black; */
-    margin-top: 0px;
-}
-
-h2 {
-    float: left;
-    margin-left: 2.5%;
-    margin-top: -20px;
     
-    /* border: 1px solid black; */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    border: 1px solid yellow;
+    width: auto;
+    height: auto;
+    font-size: 2vw;
+    grid-column: span 2;
 }
 
-#pf-title {
-    flex-wrap: wrap;
-    /* border: 1px solid black; */
-    width: 60%;
-    height: 150px;
+/* section1-box1 CONTENT */
+
+img {
+    max-width: 100%;
+    float: left;
+    border-radius: 25px;
+    border: 1px solid black;
 }
 
-#links {
+#section1-box1-title {
+    border: 1px solid blue;
+    display: block;
+}
+
+#name {
+    border: 1px solid black;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+#career {
+    border: 1px solid black;
+    margin-top: 0px;
+    color: #EBF4DD;
+}
+
+/* ----------------------- */
+
+#section1-box2 {
+    margin-top: 3%;
     margin-left: 2.5%;
-    flex-wrap: wrap;
-    font-size: 15px;
+    font-size: 2vw;
     width: 20%;
     height: 150px;
-    /* border: 1px solid black; */
+    border: 1px solid black;
+    grid-column: span 1;
+}
+
+/* section1-box2 CONTENT */
+
+#section1-box3 {
+    margin-top: 3%;
+    margin-left: 2.5%;
+    margin-right: 2.5%;
+    text-align: center;
+    border: 1px solid black;
+    
+    grid-column: span 3;
 }
 
 a {
